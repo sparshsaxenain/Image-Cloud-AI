@@ -178,3 +178,5 @@ pyrightconfig.json
 development.ipynb
 test-images/
 image_index.db
+Ingest Images.pdf
+.gitignore

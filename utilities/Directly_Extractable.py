@@ -1,6 +1,6 @@
+from __future__ import annotations
 from pydantic import BaseModel, Field, ConfigDict
 from typing import List, Optional, Literal, Dict, Any
-from __future__ import annotations
 import hashlib
 import mimetypes
 from pathlib import Path
